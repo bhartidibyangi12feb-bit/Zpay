@@ -1,0 +1,7 @@
+{
+  "name": "ZPay - Smart Payment App",
+  "description": "A high-fidelity mobile payment application clone with QR scanning, transaction history, and animated payment success flows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
